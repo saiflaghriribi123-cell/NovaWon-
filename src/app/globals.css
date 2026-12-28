@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --background: #070b0a;
+  --foreground: #f4f7f5;
+  --emerald: #34d399;
+  --gold: #d4af77;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-manrope);
+  --font-display: var(--font-outfit);
+  --font-arabic: var(--font-ibm-arabic);
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--background);
+}
+
+body {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top, rgba(16, 185, 129, 0.08), transparent 32%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-manrope), var(--font-ibm-arabic), sans-serif;
+}
+
+html[lang="ar"] body,
+html[dir="rtl"] body {
+  font-family: var(--font-ibm-arabic), var(--font-manrope), sans-serif;
+}
+
+html[lang="ar"] .font-display,
+html[dir="rtl"] .font-display {
+  font-family: var(--font-ibm-arabic), var(--font-outfit), sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-outfit), var(--font-ibm-arabic), sans-serif;
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, black, transparent 88%);
+}
+
+::selection {
+  background: rgba(52, 211, 153, 0.28);
+  color: white;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#1a120e"/>
+  <rect x="36" y="36" width="1128" height="558" rx="28" fill="#241812" stroke="#5a3b2a"/>
+  <text x="72" y="110" fill="#d4b08a" font-family="ui-serif, Georgia" font-size="22" letter-spacing="5">FASHION ZAYYAN</text>
+  <text x="72" y="176" fill="#f8efe6" font-family="ui-serif, Georgia" font-size="52">Jellabas &amp; Kaftans</text>
+  <text x="72" y="226" fill="#cbb39a" font-family="ui-sans-serif, system-ui" font-size="22">Moroccan fashion storefront · Next.js + Supabase</text>
+  <rect x="72" y="280" width="240" height="250" rx="18" fill="#3a241b"/>
+  <rect x="332" y="280" width="240" height="250" rx="18" fill="#4a2d20"/>
+  <rect x="592" y="280" width="240" height="250" rx="18" fill="#2f1d16"/>
+  <rect x="852" y="280" width="240" height="250" rx="18" fill="#533226"/>
+  <path d="M150 500 C150 390 192 340 192 340 C192 340 234 390 234 500" stroke="#e8c9a4" stroke-width="8" fill="none"/>
+  <path d="M410 500 C410 390 452 340 452 340 C452 340 494 390 494 500" stroke="#f0d7b8" stroke-width="8" fill="none"/>
+  <path d="M670 500 C670 390 712 340 712 340 C712 340 754 390 754 500" stroke="#e8c9a4" stroke-width="8" fill="none"/>
+  <path d="M930 500 C930 390 972 340 972 340 C972 340 1014 390 1014 500" stroke="#f0d7b8" stroke-width="8" fill="none"/>
+  <circle cx="192" cy="328" r="16" fill="#e8c9a4"/>
+  <circle cx="452" cy="328" r="16" fill="#f0d7b8"/>
+  <circle cx="712" cy="328" r="16" fill="#e8c9a4"/>
+  <circle cx="972" cy="328" r="16" fill="#f0d7b8"/>
+</svg>
